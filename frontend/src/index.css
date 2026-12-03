@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --rb-primary: #203F63;
+    --rb-secondary: #2D5B88;
+    --rb-bg: #F4F6FA;
+    --rb-card: #FFFFFF;
+    --rb-text: #26364A;
+    --rb-muted: #5C6F84;
+    --rb-border: #DCE3ED;
+    --rb-success: #2E8B65;
+    --rb-warning: #B77B22;
+    --rb-danger: #B23A3A;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--rb-bg);
+    color: var(--rb-text);
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s ease-out both;
+}
+
+@keyframes toastSlide {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-toast {
+  animation: toastSlide 0.22s ease-out both;
+}
